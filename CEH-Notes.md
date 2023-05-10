@@ -34,77 +34,47 @@ Module5 - Vulnerability Analysis:
 
 Module6 - System Hacking:
 	- Steganography
-		○ SNOW (file steganography)
-			§ Encrypt --> Snow.exe -C -p (password) -m (message) (original file name) (concealed file name)
-			§ Decrypt --> Snow.exe -C -p (password) (concealing file)
-		○ OpenStego
-			§ Hide data within an image
+		* SNOW (file steganography)
+			- Encrypt --> Snow.exe -C -p (password) -m (message) (original file name) (concealed file name)
+			- Decrypt --> Snow.exe -C -p (password) (concealing file)
+		*  OpenStego
+			- Hide data within an image
 	- Responder LLMNB
-		○ Responder -I <interface name>
-		○ Will poison requests and capture login information.
+		*  Responder -I <interface name>
+		*  Will poison requests and capture login information.
 		
 	- JohntheRipper -- JtR Hash cracking.  Determines the type of hash on it's own
-		○ John (path to file containing hash)
+		*  John (path to file containing hash)
 
 	- L0phtCrack  (Crack remote or local system accounts)
-		○ Run the tool and specify the server that you'd like to get the data from
+		*  Run the tool and specify the server that you'd like to get the data from
 		
-		
-			
-		
-	
-Module7 - Malware Threats:
-	- :
-	
-Module8 - Sniffing:
-	- :
-	
-Module9 - Social Engineering:
-	- :
-	
-Module10 - Denial of Service:
-	- :
 
-Module11 - Session Hijacking:
-	- :
-	
-Module12 - Evading IDS, Firewalls, and Honeypots:
-	- :
-	
 Module13 - Hacking Web Servers:
 	- Hydra  (brute-force tool)
-		○ Hydra -L (username file) -P (password file) (protocol)://(server)
-			§ -l if the username is known
-			§ -p if the password is known
-			§ -vv for verbose output
+		*  Hydra -L (username file) -P (password file) (protocol)://(server)
+			- -l if the username is known
+			- -p if the password is known
+			- -vv for verbose output
 	
 Module14 - Hacking Web Applications:
 	- WPScan 
-		○ Wpscan --url (wordpress site)
-			§ -u --> username
-			§ -P --> password file to enumerate
+		*  Wpscan --url (wordpress site)
+			- -u --> username
+			- -P --> password file to enumerate
 	- OWASP Zap  WebProxy tool and app vulnerability scanner
 	
 Module15 - SQL Injections:
 	- SQLMap -->
-		○ Sqlmap --url="(FULL URL WITH PROPER SPELLING)" --cookie="(COOKIE VALUES)" --dump
-		○ For DVWA the cookie was "PHPSESSID=<get cookie from browser> and security=low"
-	
-Module16 - Hacking Wireless Networks:
-	- :
+	        * Sqlmap --url="(FULL URL WITH PROPER SPELLING)" --cookie="(COOKIE VALUES)" --dump
+		* For DVWA the cookie was "PHPSESSID=<get cookie from browser> and security=low"
 	
 Module17 - Hacking Mobile Platforms:
 	- PhoneSploit  (Force starting applications, and ability to connect to android devices.)
-		○ Start with python3 phonesploit.py
-		○ Enter IP address of device to connect to (gather through normal enumeration means)
-		○ 4 to access shell
-		○ Photos or Downloads are located under "/mnt/sdcard/"
-	
-Module18 - IoT and OT Hacking:
-	- :
-	
-Module19 - Cloud Computing:
-	- :
+		*  Start with python3 phonesploit.py
+		*  Enter IP address of device to connect to (gather through normal enumeration means)
+		*  4 to access shell
+		*  Photos or Downloads are located under "/mnt/sdcard/"
 
 Module20 - Cryptography:
 	- Hashing Tools:
